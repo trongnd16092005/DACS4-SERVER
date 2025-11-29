@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="common">
+    <output-path>$PROJECT_DIR$/out/artifacts/common</output-path>
+    <root id="archive" name="common.jar">
+      <element id="dir-copy" path="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/api" />
+      <element id="dir-copy" path="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto" />
+    </root>
+  </artifact>
+</component>

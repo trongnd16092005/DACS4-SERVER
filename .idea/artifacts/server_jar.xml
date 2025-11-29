@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="server.jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/server_jar</output-path>
+    <root id="archive" name="scribble.jar">
+      <element id="module-output" name="scribble" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/mysql-connector-j-8.3.0.jar" path-in-jar="/" />
+      <element id="dir-copy" path="$PROJECT_DIR$/out/production/scribble/com/example/scribble/bootstrap" />
+      <element id="dir-copy" path="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common" />
+      <element id="dir-copy" path="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao" />
+      <element id="dir-copy" path="$PROJECT_DIR$/out/production/scribble/com/example/scribble/service" />
+    </root>
+  </artifact>
+</component>
